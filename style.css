@@ -1,0 +1,240 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 0px;
+    margin:0px;
+    box-sizing: border-box;
+    border: none;
+}
+
+.full_container{
+    width:100vw;
+    height:auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(207, 206, 206,0.5);
+}
+
+.container{
+    width:60%;
+    display: flex;
+   
+    flex-direction: column;
+      
+}
+
+.hero_image{
+    width:100%;
+    height:200px;
+    
+}
+
+.some_info{
+    margin-top: -5px;
+    width:100%;
+    height:30px;
+}
+
+.pic_container{
+
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: 1fr 0.5fr;
+    height: 80%;
+    justify-content: center;
+    align-items: center;
+}
+
+.pic_container button{
+    width:90%;
+    height:95%;
+    background-color: rgb(165, 163, 163);
+}
+
+.one{
+    border-radius: 30px 2px 0px 4px;
+}
+
+.two{
+    border-radius: 2px 30px 4px 0px;
+}
+
+.three{
+    border-radius: 4px 0px 2px 30px;
+}
+
+.four{
+    border-radius: 0px 4px 30px 2px;
+}
+
+.about_us_container{
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+.about_us{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width:90%;
+    gap:5px;
+}
+
+.title_about{
+    font-size: 14px;
+   
+}
+
+.title_focus_about{
+    font-size: 20px;
+    font-weight: 900;
+}
+
+.about_description{
+    color: rgb(154, 152, 152);
+    width:80%;
+}
+
+.milestone_container{
+    margin-top: 5px;
+    display: flex;
+    gap:10px;
+}
+
+.milestone_container button{
+    display: flex;
+    flex-direction: column;
+    padding:10px;
+    border-radius: 4px;
+    background-color: rgb(188, 185, 185);
+}
+
+.number_milestone{
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.text_milestone{
+    font-size: 12px;
+    color: gray;
+}
+
+.end_about_us{
+    font-size: 12px;
+    font-style: italic;
+}
+
+.services_fullcontainer{
+    padding: 20px;
+     background-color: rgb(176, 175, 175);
+     display: flex;
+     flex-direction: column;
+}
+
+.title_service_container{
+   font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.blue{
+    color: rgb(14, 75, 118);
+}
+
+.services_container{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+.services button{
+    height:60px;
+    width:80px;
+    border-radius: 4px;
+}
+
+.services{
+    margin-top: 10px;
+    display:flex;
+    border:1px solid rgb(184, 182, 182);
+    border-radius: 8px;
+    gap:10px;
+    width:90%;
+    background-color: rgb(184, 182, 182);
+    color: rgb(106, 105, 105);
+    padding: 10px;
+    text-align: center;
+}
+
+.work_process_container{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.text_work_process{
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.display_work_process{
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+.grey_work_process{
+    border-radius: 50%;
+    width:30px;
+    height: 30px;
+}
+
+.black_work_process{
+    border-radius: 50%;
+    width:10px;
+    height:10px;
+    margin-left: -10px;
+    align-items: start;
+    margin-bottom: 50px;
+}
+
+.display_work_process div{
+    display: flex;
+    flex-direction: row;
+    
+}
+
+.footer_container{
+    display: flex;
+    flex-direction: column;
+}
+
+.footer_black{
+    width:100%;
+    height:20px;
+}
+
+.footer_grey{
+    width:100%;
+    height:40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
